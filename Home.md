@@ -1,1 +1,1 @@
-Welcome to the AION-Meter-Reloaded wiki!
+# Bienvenue sur le guide d'utilisation de AIONMeter-Reloaded
